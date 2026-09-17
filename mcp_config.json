@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "deepbom": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/node_modules/deepbom/bin/deepbom.mjs", "mcp"],
+      "cwd": "${PLUGIN_ROOT}",
+      "env": { "DEEPBOM_MCP_ALLOWED_ROOTS": "${PLUGIN_ROOT}" }
+    }
+  }
+}

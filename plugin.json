@@ -1,0 +1,4 @@
+{
+  "name": "deepbom",
+  "description": "Inspect AI model artifacts locally with DEEPBOM. Report full SHA-256, serialized structure, defects, cautions, and evidence gaps without executing model code."
+}
