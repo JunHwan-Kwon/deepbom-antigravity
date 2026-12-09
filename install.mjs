@@ -18,7 +18,7 @@ const workspace = await realpath(path.resolve(args[1]));
 if (!(await stat(workspace)).isDirectory()) throw new Error("Workspace must be a directory.");
 const enginePath = path.join(root, "node_modules", "deepbom");
 const engine = JSON.parse(await readFile(path.join(enginePath, "package.json"), "utf8"));
-if (engine.version !== "1.103.0") throw new Error("Expected DEEPBOM 1.103.0. From source, first run npm ci --ignore-scripts.");
+if (engine.version !== "2.6.7") throw new Error("Expected DEEPBOM 2.6.7. From source, first run npm ci --ignore-scripts.");
 const staging = await mkdtemp(path.join(tmpdir(), "deepbom-plugin-install-"));
 try {
   const plugin = path.join(staging, "deepbom");

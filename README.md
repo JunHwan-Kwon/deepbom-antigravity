@@ -2,7 +2,7 @@
 
 Inspect AI deployment artifacts locally without executing model code. Get the full SHA-256, serialized structure, artifact defects, cautions, evidence gaps, and the limits of static analysis.
 
-This community plugin connects **DEEPBOM 1.103.0** to **Google Antigravity CLI**. Plugin release: **1.0.0**. It is independently published by Jun-Hwan Kwon; it is not a Google-reviewed or Google-endorsed store listing.
+This community plugin connects **DEEPBOM 2.6.7** to **Google Antigravity CLI**. Plugin release: **1.0.0**. It is independently published by Jun-Hwan Kwon; it is not a Google-reviewed or Google-endorsed store listing.
 
 ## Install
 

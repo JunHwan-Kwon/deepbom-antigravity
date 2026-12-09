@@ -1,8 +1,12 @@
 # Validation
 
-Plugin version: 1.0.0. Pinned engine: DEEPBOM 1.103.0.
+Plugin version: 1.0.1. Pinned engine: DEEPBOM 2.6.7.
 
-Automated MCP integration checks exercise a fresh process, all four tool declarations, capability metadata, selected summary output, finding counts, detailed operation tables, independent SHA-256 checks, a hash mismatch, and a path outside the workspace.
+Automated MCP integration checks exercise a fresh process, all ten current tool declarations, capability metadata, selected summary output, finding counts, detailed operation tables, independent SHA-256 checks, a hash mismatch, and a path outside the workspace.
+
+The automated MCP child uses a clock set to 2100 and checks actual TFLite inspection, alongside ONNX and SafeTensors. These are protocol checks; the historical host conversation below has not been repeated for 1.0.1.
+
+## Historical host check — plugin 1.0.0
 
 Antigravity CLI host: 1.2.5 on Linux with Node.js 24.12.0 and Gemini 3.8 Flash (High), tested on 2026-09-17. The self-contained plugin installed successfully and all four MCP tools appeared in the host. The host loaded the `deepbom-inspect` skill and completed a real conversation using one `deepbom_audit` call with `output_format: "json-compact"` and `section: "summary"`. One MCP approval was granted for that call only; no permission settings were changed.
 
