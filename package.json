@@ -1,6 +1,6 @@
 {
   "name": "deepbom-antigravity",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "DEEPBOM artifact evidence plugin for Google Antigravity",
   "type": "module",
@@ -9,7 +9,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "deepbom": "2.6.7"
+    "deepbom": "2.9.0"
   },
   "scripts": {
     "test": "node --test test/*.test.mjs",

@@ -57,9 +57,9 @@ test("installed plugin engine: selected evidence, hash binding, and allowed root
   const call = (name, args) => request("tools/call", { name, arguments: args });
   try {
     const init = await request("initialize", { protocolVersion: "2025-11-25", capabilities: {}, clientInfo: { name: "deepbom-plugin-test", version: "1.0.0" } });
-    assert.equal(init.serverInfo.version, "2.6.7");
+    assert.equal(init.serverInfo.version, "2.9.0");
     child.stdin.write(JSON.stringify({ jsonrpc: "2.0", method: "notifications/initialized" }) + "\n");
-    assert.deepEqual((await request("tools/list")).tools.map(t => t.name), ["deepbom_bom_input_template", "deepbom_export_bom", "deepbom_model_hierarchy", "deepbom_evidence_workflow", "deepbom_optimization_report", "deepbom_export_optimization_report", "deepbom_capabilities", "deepbom_audit", "deepbom_diff", "deepbom_explain_rule"]);
+    assert.deepEqual((await request("tools/list")).tools.map(t => t.name), ["deepbom_bom_input_template", "deepbom_export_bom", "deepbom_model_hierarchy", "deepbom_evidence_workflow", "deepbom_optimization_report", "deepbom_export_optimization_report", "deepbom_capabilities", "deepbom_audit", "deepbom_lineage", "deepbom_diff", "deepbom_explain_rule"]);
     const caps = JSON.parse((await call("deepbom_capabilities", {})).content[0].text);
     assert.equal(caps.privacy.analysis_location, "local_process");
     assert.equal(caps.privacy.model_bytes_network_transfer, false);
@@ -85,6 +85,10 @@ test("installed plugin engine: selected evidence, hash binding, and allowed root
     assert.ok(!tflite.isError, JSON.stringify(tflite));
     assert.equal(JSON.parse(tflite.content[0].text).sections.summary.artifact.sha256,
       createHash("sha256").update(await readFile(path.join(workspace, "relu.tflite"))).digest("hex"));
+    const lineage = await call("deepbom_lineage", { baseline: fixture, candidate: fixture, lineage_policy: "candidate_parameters" });
+    assert.ok(!lineage.isError, JSON.stringify(lineage));
+    assert.equal(lineage.structuredContent.policy.decision, "ACCEPT");
+    assert.ok(lineage.structuredContent.receipt.coverage.matched > 0);
     const badHash = await call("deepbom_audit", { path: fixture, expected_sha256: "0".repeat(64) });
     assert.equal(badHash.isError, true);
     const outside = await call("deepbom_audit", { path: source });

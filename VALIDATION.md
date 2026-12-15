@@ -1,10 +1,10 @@
 # Validation
 
-Plugin version: 1.0.1. Pinned engine: DEEPBOM 2.6.7.
+Plugin version: 1.0.2. Pinned engine: DEEPBOM 2.9.0.
 
-Automated MCP integration checks exercise a fresh process, all ten current tool declarations, capability metadata, selected summary output, finding counts, detailed operation tables, independent SHA-256 checks, a hash mismatch, and a path outside the workspace.
+Automated MCP integration checks exercise a fresh process, all eleven current tool declarations, capability metadata, selected summary output, finding counts, detailed operation tables, paired-weight receipts and explicit policy decisions, independent SHA-256 checks, a hash mismatch, and a path outside the workspace.
 
-The automated MCP child uses a clock set to 2100 and checks actual TFLite inspection, alongside ONNX and SafeTensors. These are protocol checks; the historical host conversation below has not been repeated for 1.0.1.
+The automated MCP child uses a clock set to 2100 and checks actual TFLite inspection, alongside ONNX and SafeTensors. These are protocol checks; the historical host conversation below has not been repeated for 1.0.2.
 
 ## Historical host check — plugin 1.0.0
 

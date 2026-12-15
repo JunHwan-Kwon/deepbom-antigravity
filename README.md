@@ -2,13 +2,13 @@
 
 Inspect AI deployment artifacts locally without executing model code. Get the full SHA-256, serialized structure, artifact defects, cautions, evidence gaps, and the limits of static analysis.
 
-This community plugin connects **DEEPBOM 2.6.7** to **Google Antigravity CLI**. Plugin release: **1.0.0**. It is independently published by Jun-Hwan Kwon; it is not a Google-reviewed or Google-endorsed store listing.
+This community plugin connects **DEEPBOM 2.9.0** to **Google Antigravity CLI**. Plugin release: **1.0.0**. It is independently published by Jun-Hwan Kwon; it is not a Google-reviewed or Google-endorsed store listing.
 
 ## Install
 
 Requirements: Node.js 20 or newer on `PATH`, and a signed-in [Antigravity CLI](https://antigravity.google/docs/cli/install/). Initial validation uses Antigravity CLI 1.2.5 on Linux. Windows and macOS installation commands are provided, but those hosts have not been tested.
 
-Download **deepbom-antigravity-1.0.0.zip** from [the release page](https://github.com/JunHwan-Kwon/deepbom-antigravity/releases/tag/v1.0.0), extract it, and run:
+Download **deepbom-antigravity-1.0.2.zip** from [the release page](https://github.com/JunHwan-Kwon/deepbom-antigravity/releases/tag/v1.0.2), extract it, and run:
 
 ```sh
 node /path/to/extracted/deepbom/install.mjs --workspace /path/to/models
